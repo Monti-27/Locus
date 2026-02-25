@@ -1,0 +1,11 @@
+[ruff]
+slug = "astral-sh/ruff"
+bug_labels = ["bug"]
+source_suffixes = [".rs"]
+not_source = ["/tests/", "/resources/", "/snapshots/", "/fixtures/", "/benches/", "/fuzz/"]
+
+[uv]
+slug = "astral-sh/uv"
+bug_labels = ["bug"]
+source_suffixes = [".rs"]
+not_source = ["/tests/", "/resources/", "/snapshots/", "/fixtures/", "/benches/", "/fuzz/", "/scripts/"]
